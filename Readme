@@ -1,11 +1,15 @@
-anban Board — Vanilla JavaScript
+Kanban Board — Vanilla JavaScript
 
 A lightweight and clean Kanban task board built with pure JavaScript (Vanilla JS).
 The project focuses on minimalism, performance, and clarity of code — without any frameworks.
 
 🚀 Demo
 
+https://vercel.com/sergey-korobovs-projects/kanban-board
 
+🖼️ Screenshot
+
+![Kanban Board Screenshot](screenshot/Screenshot.png)
 
 📌 Features
 
