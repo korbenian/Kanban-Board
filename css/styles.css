@@ -1,0 +1,162 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #8b108d, #f5f7fa); /* твой цвет */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#app {
+  display: flex;
+  justify-content: center;
+
+  gap: 40px;
+  width: 90%;
+  height: 90%;
+}
+
+/* ===== КОЛОНКИ ===== */
+.column {
+  background: #ffffff;
+  width: 25%;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+  
+  display: flex;
+  flex-direction: column;
+  height: 90%;
+}
+
+.column h2 {
+  margin: 0 0 16px 0;
+  font-size: 22px;
+  font-weight: 600;
+  text-align: center;
+  color: #333;
+}
+
+/* Поле для задач */
+.fields {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+/* ===== Задачи ===== */
+.task {
+  background: #f5f5f5;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 15px;
+  color: #333;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+
+  transition: 0.2s ease;
+  cursor: pointer;
+}
+
+.task:hover {
+  transform: scale(1.02);
+  background: #ededed;
+}
+
+/* ===== Input добавления задачи ===== */
+.taskInput {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1.5px solid #bbb;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.taskInput:focus {
+  border-color: #8b108d;
+  box-shadow: 0 0 6px rgba(139, 16, 141, 0.4);
+}
+
+/* ===== Кнопка Add ===== */
+.addBTN {
+  margin-top: 16px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+
+  background-color: rgb(113, 224, 200); /* твой цвет */
+  color: #000;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.addBTN:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.addBTN:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px; /* расстояние между задачами */
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+/* Одна задача */
+.taskItem {
+  background: #ffffff;
+  padding: 12px 14px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border: 1.5px solid rgba(139, 16, 141, 0.25); /* лёгкая фиолетовая рамка */
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+
+  transition: 0.2s ease;
+}
+
+/* Hover эффект */
+.taskItem:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+/* Текст задачи */
+.taskItem span {
+  font-size: 15px;
+  color: #333;
+}
+
+/* Кнопка удаления */
+.deleteBTN {
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: #d9534f;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.deleteBTN:hover {
+  transform: scale(1.2);
+  color: #c9302c;
+}
