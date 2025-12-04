@@ -64,3 +64,5 @@ Clone the repository:
 
 git clone https://github.com/korbenian/Kanban-Board.git
 cd Kanban-Board
+
+[def]: scre
